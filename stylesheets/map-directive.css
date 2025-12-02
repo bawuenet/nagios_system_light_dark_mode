@@ -46,7 +46,7 @@ div#popup {
 	height: auto;
 	padding: 3px;
 	border: 1px solid black;
-	background-color: #ffffcc;
+	background-color: var(--map-popup-bg);
 	pointer-events: none;
 }
 
