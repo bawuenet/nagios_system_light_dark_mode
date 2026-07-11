@@ -61,17 +61,17 @@ TH.downtime    { font-size: 9pt; text-align: left; padding: 0 3px 0 3px; border-
 .downtimeINACTIVE      { background-color: var(--status-ok); border: 1px solid var(--border); font-weight: bold; float: left; }
 .processOK             { background-color: var(--status-ok); border: 1px solid var(--border); font-weight: bold; }
 .processUNKNOWN        { background-color: var(--status-unknown); border: 1px solid var(--border); font-weight: bold; }
-.processWARNING        { background-color: #ffff00; border: 1px solid var(--border); font-weight: bold; }
+.processWARNING        { background-color: var(--status-warning); border: 1px solid var(--border); font-weight: bold; }
 .processCRITICAL       { background-color: var(--status-critical); border: 1px solid var(--border); font-weight: bold; }
 .modeACTIVE            { background-color: var(--status-ok); border: 1px solid var(--border); font-weight: bold; }
-.modeSTANDBY           { background-color: #ffff00; border: 1px solid var(--border); font-weight: bold; }
+.modeSTANDBY           { background-color: var(--status-warning); border: 1px solid var(--border); font-weight: bold; }
 
 .hostUP           { background-color: var(--status-ok); border: 1px solid var(--border); font-weight: bold; float: left; }
 .hostDOWN         { background-color: var(--status-critical); border: 1px solid var(--border); font-weight: bold; float: left; }
 .hostUNREACHABLE  { background-color: var(--status-critical); border: 1px solid var(--border); font-weight: bold; float: left; }
 
 .serviceOK        { background-color: var(--status-ok); border: 1px solid var(--border); font-weight: bold; float: left; }
-.serviceWARNING   { background-color: #ffff00; border: 1px solid var(--border); font-weight: bold; float: left; }
+.serviceWARNING   { background-color: var(--status-warning); border: 1px solid var(--border); font-weight: bold; float: left; }
 .serviceUNKNOWN   { background-color: var(--status-unknown); border: 1px solid var(--border); font-weight: bold; float: left; }
 .serviceCRITICAL  { background-color: var(--status-critical); border: 1px solid var(--border); font-weight: bold; float: left; }
 
