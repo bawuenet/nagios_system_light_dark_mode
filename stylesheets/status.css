@@ -12,8 +12,8 @@
 table.status { font-size: 9pt; padding: 0 0 10 0; }
 th.status    { font-size: 9pt; text-align: left; padding: 0 3px 0 3px; border-bottom: 1px solid var(--table-header-bg); color: var(--table-header); }
 div.status   { font-size: 10pt; text-align: center; }
-.statusOdd   { font-size: 8pt; background-color: var(--odd-row); line-height: 150%; padding: 0 4 0 4; }
-.statusEven  { font-size: 8pt; background-color: var(--even-row); line-height: 150%; padding: 0 4 0 4; }
+.statusOdd   { font-size: 8pt; background-color: var(--odd-row); line-height: 150%; }
+.statusEven  { font-size: 8pt; background-color: var(--even-row); line-height: 150%; }
 
 .statusPENDING  { font-size: 8pt; background-color: var(--status-bg-pending); border: 1px solid var(--border); padding: 0 5 0 5; }
 .statusOK       { font-size: 8pt; background-color: var(--status-ok); border: 1px solid var(--border); padding: 0 5 0 5; }
