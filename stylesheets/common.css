@@ -76,6 +76,7 @@ not important:  blue             aaccff  777777
   --info-message-bg: #efefaa;
   --legacy-map-popup-bg: #eeeeaa;
   --map-popup-bg: #ffffcc;
+  background-color: var(--background);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -117,6 +118,7 @@ not important:  blue             aaccff  777777
     --info-message-bg: #393939;
     --legacy-map-popup-bg: #49492d;
     --map-popup-bg: #4a4a1f;
+    background-color: var(--background);
   }
 
   .modal-content {
