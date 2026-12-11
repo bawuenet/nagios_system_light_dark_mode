@@ -1,0 +1,25 @@
+From 540f27f636eb20dbd5ef6f38d3cdf515a595f625 Mon Sep 17 00:00:00 2001
+From: Andreas Thienemann <andreas@bawue.net>
+Date: Fri, 11 Dec 2026 14:59:07 +0100
+Subject: [PATCH] Include stylesheet in index.php frameset to prevent
+ color-changes on pageload
+
+---
+ html/index.php.in | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/html/index.php.in b/html/index.php.in
+index acf56d5..451e221 100644
+--- a/html/index.php.in
++++ b/html/index.php.in
+@@ -40,6 +40,7 @@ if ($theme != 'dark' && $theme != 'light') {
+ <head>
+ 	<meta name="ROBOTS" content="NOINDEX, NOFOLLOW">
+ 	<title>Nagios: <?php echo $_SERVER['SERVER_NAME']; ?></title>
++	<link rel="stylesheet" href="stylesheets/common.css">
+ 	<link rel="shortcut icon" href="images/favicon.ico" type="image/ico">
+ 
+ 	<style>
+-- 
+1.8.3.1
+
